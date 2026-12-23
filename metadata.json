@@ -1,0 +1,6 @@
+{
+  "name": "AeroNexus",
+  "description": "Smart Passenger Management & Recovery System for airline irregular operations, automated rebooking, voucher care, and hub disruption control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
